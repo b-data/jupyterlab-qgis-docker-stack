@@ -11,8 +11,8 @@ ARG OTB_VERSION
 
 ARG NB_USER=jovyan
 ARG NB_UID=1000
-ARG JUPYTERHUB_VERSION=6.2.0
-ARG JUPYTERLAB_VERSION=4.6.7
+ARG JUPYTERHUB_VERSION=6.3.0
+ARG JUPYTERLAB_VERSION=4.7.0
 ARG PYTHON_VERSION
 ARG GIT_VERSION
 ARG TURBOVNC_VERSION=3.3.3
@@ -429,6 +429,7 @@ RUN export $(cat /etc/os-release | grep "^ID=debian" | xargs) \
       libmuparserx4.* \
       '^libopencv-core[0-9][0-9.][0-9][a-z]?$' \
       '^libopencv-ml[0-9][0-9.][0-9][a-z]?$' \
+      '^libopenmpi[0-9]+$' \
       libtinyxml-dev; \
     if [ -n "${OTB_VERSION}" ]; then \
       if [ "$(echo ${OTB_VERSION} | cut -c 1)" -lt "8" ]; then \
