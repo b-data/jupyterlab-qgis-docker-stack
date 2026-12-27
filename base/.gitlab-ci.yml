@@ -1,5 +1,5 @@
 variables:
-  GIT_VERSION: "2.56.1"
+  GIT_VERSION: "2.98.0"
 
 workflow:
   rules:
