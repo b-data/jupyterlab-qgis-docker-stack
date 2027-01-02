@@ -74,7 +74,7 @@ docker build \
   --build-arg CUDA_VERSION=13.5.1 \
   --build-arg QGIS_VERSION=4.4.0 \
   --build-arg PDAL_VERSION=2.10.2 \
-  --build-arg OTB_VERSION=9.1.1 \
+  --build-arg OTB_VERSION=10.0.0 \
   --build-arg PYTHON_VERSION=3.14.11 \
   --build-arg GIT_VERSION=2.98.0 \
   -t jupyterlab/cuda/qgis/base \

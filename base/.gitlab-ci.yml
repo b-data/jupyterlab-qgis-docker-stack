@@ -5,7 +5,7 @@ workflow:
   rules:
     - if: $CI_COMMIT_BRANCH == "main" && $CUDA_BASE_IMAGE != "ubuntu"
       variables:
-        OTB_VERSION: "9.1.1"
+        OTB_VERSION: "10.0.0"
         PYTHON_VERSION: "3.14.11"
     - if: $CI_COMMIT_BRANCH == "main" && $CUDA_BASE_IMAGE == "ubuntu"
       variables:
@@ -13,6 +13,7 @@ workflow:
         BASE_IMAGE_TAG: "$CUDA_BASE_IMAGE_TAG"
         CUDA_IMAGE_SUBTAG: "base-$BASE_IMAGE$BASE_IMAGE_TAG"
         CUDA_VERSION: "13.5.1"
+        OTB_VERSION: "10.0.0"
         PYTHON_VERSION: "3.14.11"
     - if: $CI_COMMIT_BRANCH == "ltr" && $CUDA_BASE_IMAGE != "ubuntu"
       variables:
